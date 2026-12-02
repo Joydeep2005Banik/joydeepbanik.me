@@ -1,5 +1,28 @@
 [
   {
+    "title": "NotesByJoydeep",
+    "description": "A minimalist digital storefront for distributing handwritten CS and ECE revision PDFs, featuring instant Razorpay checkout, Google OAuth, and strict per-order download limits.",
+    "details": "NotesByJoydeep replaces multi-item cart complexity with a fast, single-item purchase and free-claim flow built on Next.js 16 App Router and Supabase. Paid orders are processed via Razorpay with server-authoritative pricing, timing-safe HMAC-SHA256 signature verification, and idempotent webhook reconciliation. To prevent link sharing and race conditions, every download is gated by a PostgreSQL SECURITY DEFINER RPC (claim_order_download) that atomically enforces a 2-download-per-order cap before generating 60-second signed URLs from a private Supabase Storage bucket. It also includes an ADMIN_EMAIL-protected /admin dashboard using direct-to-storage signed upload URLs to bypass serverless payload limits, plus a /api/health Vercel Cron keep-alive.",
+    "tech": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Framer Motion",
+      "Supabase",
+      "PostgreSQL",
+      "Razorpay",
+      "Vercel"
+    ],
+    "url": {
+      "live": "https://notes-by-joydeep.vercel.app"
+    },
+    "image": "/project-3.png",
+    "platform": "Web App",
+    "date": "2026",
+    "status": true
+  },
+  {
     "title": "CTFy",
     "description": "Fast, minimal, and container-free CTF platform for cybersecurity clubs, hackathons, and quiz competitions.",
     "details": "CTFy bridges competition design and instant live hosting into a single, distraction-free environment. You get real-time PIN-gated arenas with markdown challenges and downloadable assets, alongside Supabase-replicated live scoreboards and host telemetry — with zero container maintenance, zero client secret leaks, and full server-side flag verification.",
