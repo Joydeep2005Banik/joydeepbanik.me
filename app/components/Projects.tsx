@@ -8,7 +8,7 @@ export default function Projects() {
       <p className="section-header mb-4 sm:mb-7">Featured Projects</p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
-        {projects.map((project: any) => (
+        {projects.slice(0, 2).map((project: any) => (
           <ProjectCard key={project.title} project={project} />
         ))}
       </div>
