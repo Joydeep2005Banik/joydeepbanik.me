@@ -3,6 +3,7 @@ import { ThemeProvider } from "@/lib/theme-context";
 import Dock from "./components/Dock";
 import KonamiCode from "./components/KonamiCode";
 import ClickSound from "./components/ClickSound";
+import NotesStorePopup from "./components/NotesStorePopup";
 import { inter, jetbrainsMono, geist } from "@/lib/fonts";
 import "./globals.css";
 
@@ -172,6 +173,7 @@ export default function RootLayout({
             </div>
           </div>
           <Dock />
+          <NotesStorePopup />
           <KonamiCode />
           <ClickSound />
         </ThemeProvider>
