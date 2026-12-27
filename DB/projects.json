@@ -1,5 +1,26 @@
 [
   {
+    "title": "Purru",
+    "description": "Lightweight 2D pixel-art desktop cat that roams, naps, and plays along your screen border. Built in Rust for Wayland and X11 with native overlays and system tray integration.",
+    "details": "Purru anchors flush along your monitor or taskbar using a click-through Wayland (zwlr_layer_shell_v1) or X11 (x11rb + XFixes) overlay so input passes straight through. Driven by an 8-state BFS animation engine and a D-Bus system tray, it runs 100% locally at ~6.7 MB RAM and ~0.1% CPU.",
+    "tech": [
+      "Rust",
+      "Wayland",
+      "X11",
+      "Linux",
+      "Shell",
+      "Python"
+    ],
+    "url": {
+      "git": "https://github.com/Joydeep2005Banik/Purru",
+      "live": "https://purru-desktop.vercel.app/"
+    },
+    "image": "/project-4.png",
+    "platform": "Open Source",
+    "date": "2026",
+    "status": true
+  },
+  {
     "title": "NotesByJoydeep",
     "description": "A minimalist digital storefront for distributing handwritten CS and ECE revision PDFs, featuring instant Razorpay checkout, Google OAuth, and strict per-order download limits.",
     "details": "NotesByJoydeep delivers an instant checkout and free-claim flow built on Next.js 16 and Supabase with server-authoritative Razorpay verification and idempotent webhooks. Every download is atomically capped at 2 claims per order via a PostgreSQL SECURITY DEFINER RPC before issuing 60-second signed Storage URLs.",

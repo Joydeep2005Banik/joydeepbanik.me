@@ -44,10 +44,12 @@ const jsonLd = {
         "Computer Vision",
         "Distributed Systems",
         "Python",
+        "Rust",
         "TypeScript",
         "Next.js",
         "Docker",
-        "Kubernetes"
+        "Kubernetes",
+        "Linux"
       ],
       "alumniOf": {
         "@type": "EducationalOrganization",
@@ -60,7 +62,7 @@ const jsonLd = {
       "url": "https://joydeepbanik.me",
       "name": "Joydeep Banik — Portfolio",
       "description":
-        "Personal developer portfolio of Joydeep Banik, featuring projects like CTFy and KubeSense, research experiences, and technical work.",
+        "Personal developer portfolio of Joydeep Banik, featuring projects like Purru, NotesByJoydeep, CTFy, and KubeSense, research experiences, and technical work.",
       "publisher": {
         "@id": "https://joydeepbanik.me/#person"
       }
@@ -80,7 +82,7 @@ export const metadata: Metadata = {
     template: "%s | Joydeep Banik",
   },
   description:
-    "Personal portfolio of Joydeep Banik, a Back-end & Applied AI/ML Developer. Explore projects like CTFy and KubeSense, research experiences, and technical work.",
+    "Personal portfolio of Joydeep Banik — Back-end & Applied AI/ML Developer. Explore Purru, NotesByJoydeep, CTFy, KubeSense, research, and technical work.",
   keywords: [
     "Joydeep Banik",
     "Joydeep",
@@ -90,7 +92,10 @@ export const metadata: Metadata = {
     "Software Engineer",
     "Next.js",
     "Python",
+    "Rust",
     "TypeScript",
+    "Purru",
+    "NotesByJoydeep",
     "CTFy",
     "KubeSense",
     "Jadavpur University"
@@ -124,7 +129,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Joydeep Banik — Back-end & Applied AI/ML Developer",
     description:
-      "Personal portfolio of Joydeep Banik, a Back-end & Applied AI/ML Developer. Explore projects like CTFy and KubeSense, research experiences, and technical work.",
+      "Personal portfolio of Joydeep Banik — Back-end & Applied AI/ML Developer. Explore Purru, NotesByJoydeep, CTFy, KubeSense, research, and technical work.",
     url: "https://joydeepbanik.me",
     siteName: "Joydeep Banik",
     locale: "en_US",
@@ -144,7 +149,7 @@ export const metadata: Metadata = {
     creator: "@joydeepbanik",
     site: "@joydeepbanik",
     description:
-      "Personal portfolio of Joydeep Banik, a Back-end & Applied AI/ML Developer. Explore projects like CTFy and KubeSense, research experiences, and technical work.",
+      "Personal portfolio of Joydeep Banik — Back-end & Applied AI/ML Developer. Explore Purru, NotesByJoydeep, CTFy, KubeSense, research, and technical work.",
     images: ["/preview.png"],
   },
 };
